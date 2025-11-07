@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Admin and Student Login Form</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style type="text/css">
+    body{
+  background: linear-gradient(rgba(0,0,50,0.5),rgba(0,0,50,0.5)),url(bg5.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+header{
+  background: #DDDDD2;
+  height: 50px;
+}
+#left-nav{
+  float:left;
+}
+
+#right-nav{
+  float:right;
+}
+#right-nav li{
+  display: inline-block;
+  margin: 10px;
+}
+
+.login-box{
+  max-width: 700px;
+  float: none;
+  margin: 150px auto;
+}
+.login-left{
+      background:  #C0C1B7;
+      padding: 30px;
+}
+.login-right{
+  background:  #CFCFC3;
+  padding: 30px;
+  outline-color: black;
+}
+placeholder{
+  color: black;
+}
+.form-control{
+  background-color: transparent !important;
+}
+ul li{
+  list-style: none;
+  display: inline-block;
+  padding: 0 15px;
+}
+
+ul li a{
+  font-size: 17px;
+}
+li a:hover{
+  color:black;
+  font-size: 20px;
+}
+  </style>
+</head>
+<body>
+    
+    <header>
+      <ul id="left-nav">
+      </ul>
+      <ul id="right-nav">
+        <li><a href="index2.html"><b>Home</b></a></li>
+       <li><a href="registration1.html"><b>Register</b></a></li>
+       <li><a href="page.html"><b>SignIn</b></a></li>
+       <li><a href="Feedback(1).html"><b>Feedback</b></a></li>
+      </ul>
+
+    </header>
+
+    <div class="container">
+    	<div class="login-box">
+    	<div class="row">
+    		<div class="col-md-6 login-left">
+    		 <h2 text align="center"><b>Admin Login</b></h2>		 	
+    				<form  action="log1.py" method="post">
+    					<div class="form-group">
+    					<label><b>Adminname</b></label>
+    					<input type="text" name="adminname" placeholder="Enter Username"class="form-control"  required>
+    				   </div>
+
+                        <div class="form-group">
+    					<label><b>Password</b></label>
+    					<input type="password" name="adminpass" placeholder="Enter Password"class="form-control"  required>
+    				   </div>
+
+                       <button type="submit" class="btn btn-primary"> Login</button>
+                   </form>
+            </div>
+             
+             <div class="col-md-6 login-right">
+    		 <h2 text align="center"><b>Student Login</b></h2>		 	
+    				<form action="log.py" method="post">
+    					<div class="form-group">
+    					<label><b>Username</b></label>
+    					<input type="text" name="loginid"placeholder="Enter Username"class="form-control"  required>
+    				   </div>
+
+                        <div class="form-group">
+    					<label><b>Password</b></label>
+    					<input type="password" name="pass" placeholder="Enter Password"class="form-control"  required>
+    				   </div>
+
+                       <button type="submit" class="btn btn-primary"> Login</button>
+                   </form>
+             </div>
+        </div>              
+      </div>
+    </div>	
+   </body>
+  </html>				

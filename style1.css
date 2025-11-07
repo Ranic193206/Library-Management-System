@@ -1,0 +1,27 @@
+
+    body{
+    	background: black;
+      
+    }
+   th{
+   	background: rosybrown;
+   	color: white;
+   	font-weight: bold;
+   	text-transform: uppercase;
+   }
+
+   table{
+   	margin: auto;
+   	height: 40vh;
+   	width: 40vw;
+   	border: 2px solid white;
+
+   }
+
+   td{
+   	background: orange;
+   	color: black;
+    text-align: center;
+   }
+
+

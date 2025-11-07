@@ -1,0 +1,59 @@
+<html>
+<head>
+  <style type="text/css">
+    *{
+      margin:0;
+      padding:0;
+    }
+    body{
+      background:pink;
+      display:flex;
+      justify-content: center;
+      
+    }
+
+  .container{
+    margin-top:5%;
+    width:500px;
+    height:300px;
+    
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+  }
+  input{
+    width:600px;
+    height:80px;
+    font-size: 30px;
+
+
+  }
+  #sub{
+    background: dodgerblue;
+    color:white;
+    margin-top: 10px;
+  }
+
+
+
+  </style>
+</head>
+<body>
+
+
+  <div class="container">
+    <form action="addbook.py" method="post">
+   <h1>Book Id</h1><input type="text" name="Bookid">
+   <h1>Book Name</h1><input type="text" name="Bookname">
+   <h1>Author Name</h1><input type="text" name="Author">
+   <h1>Total</h1><input type="text" name="Total">
+
+
+   <input id="sub" type="submit"value="SUBMIT" name="submit">
+  </form>
+
+   </div>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+
+body{
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
+	background: dodgerblue;
+	background-size: cover;
+
+}
+.box1{
+	width: 280px;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	color: white;
+}
+.box1 h1{
+	align-content: center;
+	float: left;
+	font-size:40px;
+	border-bottom: 6px blue;
+	margin-bottom: 50px;
+	padding: 13px 0; 
+
+}
+.box1 {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 400px;
+	padding: 40px;
+	background: black;
+	box-sizing: border-box;
+	box-shadow: 0 15px 25px blue;
+
+}
+.textbox{
+	font-size: 18px;
+	font-weight: 600;
+
+}
+.textbox{
+	width: 100%;
+	overflow: hidden;
+	font-size: 20px;
+	padding: 8px 0;
+	border-bottom: 1px solid blue;
+}
+
+.textbox input{
+	border:none;
+	outline: none;
+	background: none;
+	color: white;
+	font-size: 18px;
+	width: 80px;
+	float: left;
+	margin: 0 10px;
+}
+.btn{
+	width: 100%;
+	background: none;
+	border: 2px solid blue;
+	color: white;
+	padding: 5px;
+	font-size: 20px;
+	cursor: pointer;
+}

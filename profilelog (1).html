@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>profile</title>
+	<style type="text/css">
+
+*{
+	margin:0;
+	padding: 0;
+	font-family: sans-serif;
+	list-style: none;
+}
+
+body{
+	background-color: grey;
+}
+
+
+header{
+	width:100vw;
+	display:flex;
+	background:dodgerblue;
+	justify-content: center;
+	align-items: center;
+	height: 40px;
+	box-shadow: 2px 9px 12px 2px rgba(69, 218, 245, 1);
+	
+}
+
+
+.container{
+
+width: 700px;
+display:flex;
+justify-content: center;
+align-items: center;
+height: 40px;
+
+}
+
+.container ul li{
+	display: inline-block;
+	padding: 0 20px;
+	font-size: 17px;
+}
+
+ul li a{
+	text-decoration: none;
+	color:white;
+}
+		
+ul li a:hover{
+	font-size: 20px;
+	color:black;
+}
+
+
+form{
+
+	display: flex;
+	width:300px;
+	margin:auto;
+	height: 400px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+ .conform{
+border-radius: 8px;
+width:250px;
+background: lightslategrey;
+display: flex;
+align-items: center;
+flex-direction: column;
+padding:20px;
+box-shadow: 6px 4px 14px 4px rgba(14, 56, 44, 1);
+
+ }
+
+ input{
+ 	margin:20px;
+ 	size: 10px;
+ 	font-size: 20px;
+ 	padding:6px;
+ 	border-radius: 6px;
+
+ }
+
+#button:hover{
+	color:white;
+	background: dodgerblue;
+	cursor: pointer;
+	transition:all 0.5s;
+}
+
+
+
+	</style>
+</head>
+<body>
+
+<header>
+	<div class="container">
+
+			<ul>
+				
+<li> <a href="index2.html">Home</a> </li>
+<li> <a href="registration1.html">Register </a></li>
+<li> <a href="page.html">SignIn</a> </li>
+<li> <a href="Feedback(1).html"> Feedback</a></li>
+
+			</ul>
+	</div>
+
+</header>
+
+<form action="pro.py" method="post">
+<div class="conform">
+	<h2>User profile</h2>
+	<input type="text" name="Username" placeholder="User Name:">
+	<br>
+	<input type="password" name="Userid" placeholder="User Id:">
+	<br>
+	<input id="button"type="submit" name="input" value="Sign In">
+</div>
+</form>
+</body>
+</html>

@@ -1,0 +1,41 @@
+*{
+	margin: 0;
+	padding:0;
+	font-family: sans-serif;
+}
+body{
+	background: dodgerblue;
+}
+
+
+.container{
+
+	width:1000px;
+	
+	margin:auto;
+	height: 100vh;
+
+
+}
+
+
+.first-div{
+
+	width:600px;
+	margin:auto;
+	background:black;
+	color:white;
+	text-align:center;
+	padding:4px;
+}
+ input{
+ 	margin-top:50px;
+	width:500px;
+	padding:6px;
+	background:black;
+	color:orange;
+	text-align:center;
+	cursor:pointer;
+	height:100px;
+	font-size:20px;
+}

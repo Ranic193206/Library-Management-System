@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Login form</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <ul id="left-nav">
+        <li><a href=""><b>LOGO</b></a></li>       
+      </ul>
+      <ul id="right-nav">
+        <li><a href=""><b>Home</b></a></li>
+       <li><a href=""><b><a href="registration.html">Register</a></b></a></li>
+       <li><a href=""><b>Sign in</b></a></li>
+       <li><a href=""><b>About</b></a></li>
+       <li><a href=""><b>Contact Us</b></a></li>
+      </ul>
+
+    </header>
+
+    <div class="textbox">
+
+    <form name="Login" action="" method="post">
+
+    <b><p style="padding-left: 50px; font-size: 20px; font-weight: 800;color: black">Login as:</p></b> 
+
+
+    <input style="margin-left: 50px; width: 18px;" type="radio" name="user" id="admin" value="admin">
+    <label for="admin"><p style="color: black"><b>Admin</b></p></label>
+
+    <input style="margin-left: 50px; width: 18px;" type="radio" name="user" id="student" value="student">
+    <label for="student"><p style="color: black"><b>Student</b></p></label>
+    </div>
+  </form>
+
+    <div id="error"></div>
+
+    <form action="student.py" method="post" onsubmit="return validate()"; >
+      <br><br>
+    <div class="login-box">
+      <h1>Login</h1>
+      
+      <div class="textbox">
+
+        <input type="text" placeholder="Username" id="username" name="username" value="" required>
+
+      </div>
+
+      <div class="textbox">
+
+        <input type="password" placeholder="Password" id="password" name="password">
+      </div><br>
+      <div class="pass">Forgot Password?</div><br>
+      <input class="btn" type="submit" name="submit" value="Sign in">
+     <p id="file_error"></p>
+
+    </div>
+  </form>
+  </body>
+</html>

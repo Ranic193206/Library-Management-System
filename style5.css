@@ -1,0 +1,90 @@
+
+body{
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
+	background: url(bg2.jpg) no-repeat;
+	background-size: cover;
+}
+a{
+	color: black;
+	font-size: 20px;
+	text-decoration: none;
+}
+header{
+	background: #33d4ff;
+	height: 70px;
+}
+#left-nav{
+	float:left;
+}
+ul li{
+	list-style-type: none; 
+}
+#right-nav{
+	float:right;
+}
+#right-nav li{
+	display: inline-block;
+	margin: 10px;
+}
+.login-box{
+	width: 280px;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	color: white;
+
+}
+.login-box h1{
+	float: left;
+	font-size:  40px;
+	border-bottom: 6px solid #33d4ff;
+	margin-bottom: 50px;
+	padding:  13px 0;
+}
+.login-box {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 400px;
+	padding: 40px;
+	background: #333333;
+	box-sizing: border-box;
+	box-shadow: 0 15px 25px #33d4ff;
+
+}
+.textbox{
+	font-size: 18px;
+	font-weight: 600;
+
+}
+.textbox{
+	width: 100%;
+	overflow: hidden;
+	font-size: 20px;
+	padding: 8px 0;
+	border-bottom: 1px solid #33d4ff;
+}
+
+.textbox input{
+	border:none;
+	outline: none;
+	background: none;
+	color: white;
+	font-size: 18px;
+	width: 80px;
+	float: left;
+	margin: 0 10px;
+}
+.btn{
+	width: 100%;
+	background: none;
+	border: 2px solid #33d4ff;
+	color: white;
+	padding: 5px;
+	font-size: 20px;
+	cursor: pointer;
+}

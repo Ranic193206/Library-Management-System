@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Home page</title>
+	<style type="text/css">
+       *{
+      margin: 0;
+      padding:0;
+      font-family: sans-serif;
+}
+body{
+      background: grey;
+      text-decoration: none;
+}
+
+
+.container{
+
+      width:1000px;
+      
+      margin:auto;
+      height: 100vh;
+
+
+}
+
+
+.first-div{
+
+      width:600px;
+      margin:auto;
+      background:black;
+      color:white;
+      text-align:center;
+      padding:4px;
+}
+ input{
+      margin-top:50px;
+      width:500px;
+      padding:6px;
+      background:black;
+      color:orange;
+      text-align:center;
+      cursor:pointer;
+      height:100px;
+      font-size:20px;
+}
+ul li{
+  list-style: none;
+
+  display: inline-block;
+  padding: 0 15px;
+}
+
+ul li a{
+  font-size: 17px;
+  text-decoration: none;
+}
+
+header{
+  background:dodgerblue;
+  display:flex;
+  justify-content: center;
+  height: 50px;
+  border-bottom: 2px solid white;
+  width:100%;
+  align-items: center;
+
+}
+
+
+li a:hover{
+  color:black;
+  font-size: 20px;
+}
+
+.left-nav{
+  width:60px;
+  height:60px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.logo{
+  width:60px;
+  height:60px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.conheader{
+  min-width:1100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+ img{
+  width:50px;
+height: 50px;
+}
+
+
+
+      </style>
+</head>
+<body>
+	<header>
+<div class="conheader">
+      <div id="left-nav">
+    <li><a href="profile.html"><b>Profile</b></a></li>       
+
+      </div>
+      <ul id="right-nav">
+        <li><a href="index2.html"><b>Home</b></a></li>
+       <li><a href="registration1.html"><b>Register</b></a></li>
+       <li><a href="page.html"><b>SignIn</b></a></li>
+       <li><a href="Feedback(1).html"><b>Feedback</b></a></li>
+      </ul>
+      </div>
+      </header>
+<center><form method="POST" action="viewbook.py">
+       <input id="btn1" type="submit" value="View Books" /><br>
+ </form>
+ <form method="POST" action="issuebook.html">
+       <input id="btn2" type="submit" value="Search & Issue Book" /><br>
+ </form>
+ <form method="POST" action="submitbook1.html">
+       <input id="btn3" type="submit" value="Submit Book" /><br>
+ </form>
+</center>
+</div>
+     
+    
+
+
+
+</body>
+</html>

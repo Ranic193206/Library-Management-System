@@ -1,0 +1,48 @@
+body{
+	background: linear-gradient(rgba(0,0,50,0.5),rgba(0,0,50,0.5)),url(bg5.jpg);
+    background-size: cover;
+    background-position: center;
+}
+a{
+	color: white;
+	font-size: 25px;
+	text-decoration: none;
+}
+header{
+	background: #DDDDD2;
+	height: 70px;
+}
+#left-nav{
+	float:left;
+}
+ul li{
+	list-style-type: none; 
+}
+#right-nav{
+	float:right;
+}
+#right-nav li{
+	display: inline-block;
+	margin: 10px;
+}
+
+.login-box{
+	max-width: 700px;
+	float: none;
+	margin: 150px auto;
+}
+.login-left{
+      background:  #C0C1B7;
+      padding: 30px;
+}
+.login-right{
+	background:  #CFCFC3;
+	padding: 30px;
+	outline-color: black;
+}
+placeholder{
+	color: black;
+}
+.form-control{
+	background-color: transparent !important;
+}

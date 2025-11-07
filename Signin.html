@@ -1,0 +1,136 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+<style type="text/css">
+  body{
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: url('th(6).jpg') no-repeat;
+  background-size: cover;
+}
+  a{
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+}
+header{
+  background: black;
+  height: 70px;
+}
+#left-nav{
+  float:left;
+}
+ul li{
+  list-style-type: none; 
+}
+#right-nav{
+  float:right;
+}
+#right-nav li{
+  display: inline-block;
+  margin: 10px;
+}
+  
+.login-card {
+  
+  width: 400px;
+  background-color: #7E7E7E;
+  margin: 0px auto ;
+  border-radius: 9px;
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.3);
+  min-height:440px;
+ 
+}
+
+.log_head{ background:#4DC889; width:400px; height:120px; border-radius:9px 9px 0 0px; }
+
+.login-card h1 {
+  text-align: center;
+  font-family:open Sans;
+  color:#FFFFFF;
+  font-weight:700px;
+  font-size:20px;
+  line-height:27px;
+  padding-top: 24px;
+  
+}
+
+.lock{ padding-left:181px; width:30px; height:37px; padding-top:10px;}
+
+.log_body{ padding:40px 20px 20px 20px;}
+
+.log_user{ background:black; color:red; border-radius: 10px; width:349px; height:31px; padding:5px; font-family:open Sans; font-weight:700px; font-size:15px; border:none; }
+
+.log_Pass{background:#FEFEFE; color:#999999; border-radius: 10px; width:349px; height:31px; padding:5px; font-family:open Sans; font-weight:700px; font-size:15px; border:none;}
+
+
+.login-submit{ background:#4DC889; border:none; border-radius: 10px; width:359px; height:36px; cursor:pointer; font-family:open Sans; font-weight:700px; font-size:15px; color:#FFFFFF; }
+
+.log_body a{ text-decoration:none; color:#78EEB2; font-family:open Sans; font-weight:900px; font-size:15px; line-height:21px;}
+
+
+</style>
+</head>
+
+<body>
+  
+<br />
+<br />
+
+<header>
+      <ul id="left-nav">
+        <li><a href=""><b>LOGO</b></a></li>       
+      </ul>
+      <ul id="right-nav">
+        <li><a href="index2.html"><b>Home</b></a></li>
+       <li><a href="registration.html"><b><a href="registration.html">Register</a></b></a></li>
+       <li><a href="#"><b>SignIn</b></a></li>
+       <li><a href="Feedback(1).html"><b>Feedback</b></a></li>
+      </ul>
+      </header>
+
+<div class="login-card">
+<div class="log_head">
+<h1>LOGIN</h1>
+</div>
+
+<div class="log_body">
+<form action="log.py" method="post">
+ <table width="200" border="0" align="center">
+  <tr>
+    <td><input type="text" placeholder="Username" id="username" name="loginid" class="log_user" value=""  ></td>
+     
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td><input placeholder="password" id="pass" value="" type="password" name="pass" class="log_Pass"></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+
+  <tr>
+  <td>&nbsp;</td>
+  </tr>
+  <tr>
+   <td><input type="submit" name="login" class="login-submit" value="SIGN IN"></td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+   <td>Don't have an account ? <a href="registration.html" rel="register">Sign Up</a></td>
+  </tr>
+</table>
+
+</form> 
+</div>
+
+</div>
+</body>
+</html>

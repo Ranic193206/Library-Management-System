@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style type="text/css">
+		*{
+			margin:0;
+			padding:0;
+		}
+
+
+	input{
+		width:400px;
+		height:50px;
+		font-size: 24px;
+		border-radius: 10px;
+
+
+	}
+	#sub{
+		background: dodgerblue;
+		color:white;
+		margin-top: 10px;
+	}
+
+
+
+header{
+  background:dodgerblue;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  border-bottom: 2px solid white;
+
+}
+
+ul li{
+  list-style: none;
+  display: inline-block;
+  padding: 0 15px;
+}
+ul li a{
+	text-decoration: none;
+	color:white;
+
+}
+
+li a:hover{
+  color:black;
+  font-size: 18px;
+}
+
+
+section{
+	display: flex;
+	background: gray;
+	justify-content: center;
+	height: 100vh;
+	align-items: center;
+
+}
+
+.container{
+	width:400px;
+	display: flex;
+    justify-content: center;
+
+
+}
+
+h1{
+	text-align: center;
+
+
+}
+
+
+
+
+	</style>
+</head>
+<body>
+
+	<header>
+  
+<div class="logo">
+    </div>
+
+      <nav>
+        <ul>
+          <li><a href="index2.html"><b>Home</b></a></li>
+       <li><a href="registration1.html"><b>Register</b></a></li>
+       <li><a href="page.html"><b>SignIn</b></a></li>
+       <li><a href="Feedback(1).html"><b>Feedback</b></a></li>
+        </ul>
+      </nav>
+</header>
+
+<section>
+	<div class="container">
+		<form action="yes2.py" method="post">
+	 <h1>Book Name</h1><input type="text" name="bookname">
+	 <h1>User Name</h1><input type="text" name="username">
+	 <h1>User ID</h1><input type="text" name="userid">
+
+	 <input id="sub" type="submit"value="ISSUE" name="submit">
+	</form>
+
+	 </div>
+	 </section>
+
+</body>
+</html>

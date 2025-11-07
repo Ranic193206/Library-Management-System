@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+ <title>
+		 library management
+	</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+   
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style type="text/css">
+  html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+    margin:0;
+    padding:0;
+    border:0;
+    outline:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+
+body {
+    line-height:1;
+}
+
+article,aside,details,figcaption,figure,
+footer,header,hgroup,menu,nav,section {
+    display:block;
+}
+
+nav ul {
+    list-style:none;
+}
+
+blockquote, q {
+    quotes:none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content:'';
+    content:none;
+}
+
+a {
+    margin:0;
+    padding:0;
+    font-size:100%;
+    vertical-align:baseline;
+    background:transparent;
+}
+
+/* change colours to suit your needs */
+ins {
+    background-color:#ff9;
+    color:#000;
+    text-decoration:none;
+}
+
+/* change colours to suit your needs */
+mark {
+    background-color:#ff9;
+    color:#000;
+    font-style:italic;
+    font-weight:bold;
+}
+
+del {
+    text-decoration: line-through;
+}
+
+abbr[title], dfn[title] {
+    border-bottom:1px dotted;
+    cursor:help;
+}
+
+table {
+    border-collapse:collapse;
+    border-spacing:0;
+}
+
+/* change border colour to suit your needs */
+hr {
+    display:block;
+    height:1px;
+    border:0;  
+    border-top:1px solid #cccccc;
+    margin:1em 0;
+    padding:0;
+}
+
+input, select {
+    vertical-align:middle;
+}
+html, body {
+  width: 100%;
+  height:100%;
+}
+
+body {
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 500% 500%;
+    animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+.mmc
+{
+    height: 100vh;
+    width: 1350px;
+    /*background-color:red; */
+
+}
+
+header
+{
+    height: 100px;
+    width: 100%;
+    background-color:none; 
+
+}
+
+section
+{
+    height: 600px;
+    width: 100%;
+    background-color:grey; 
+
+}
+
+
+.logo img
+{
+    height: 80px;
+    width: 50px;
+
+    padding: 2px;
+    float: left;
+}
+
+li a
+{
+    color: black;
+    text-decoration: none;
+}
+
+nav
+{
+    margin-right:10px;
+    float: right;
+    word-spacing: 40px;
+    padding: 0px;
+}
+
+nav li
+{
+  display: inline;
+  line-height: 10px;
+
+}
+.container img{
+    width:100vw;
+    height:600px;
+
+}
+section{
+    position:relative;
+}
+
+section .container{
+
+    position: absolute;
+    opacity: 0;
+    width:100%;
+
+}
+section .container.active{
+    opacity:1;
+    transition: all 5s;
+}
+
+footer{
+
+    position: relative;
+    height: 200px;
+    width: 100vw;
+    background-color:none ;
+}
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-facebook {
+  background: #3B5998;
+  color: white;
+}
+
+.fa-twitter {
+  background: #55ACEE;
+  color: white;
+}
+.fa-youtube {
+  background: #bb0000;
+  color: white;
+}
+
+.fa-instagram {
+  background: #125688;
+  color: white;
+}
+.fa-whatsapp{
+    background:#32CD32;
+    color: white;
+}
+.fa-snapchat-ghost {
+  background: #fffc00;
+  color: white;
+  text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+}
+
+.main-content{
+    display: flex;
+    height:150px;
+  width: 100vw;
+
+}
+.main-content.box{
+    flex-basis: 100%;
+    padding: 130px 240px;
+}
+.box h2{
+    font-size: 1.125rem;
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+.box.content{
+    margin: 240px 0 0 0;
+}
+.left.content p{
+    text-align: justify;
+    
+}
+.left.content.social{
+    margin: 20px 0 0 0;
+}
+.left.content.social a{
+    padding: 0 20px;
+}
+.left.content.social a span{
+    background-color: #1a1a1a;
+    line-height: 600px;
+    text-align: center;
+    font-size: 18px;
+    border-radius: 500px;
+    transition: 0.3s;
+}
+.left.content.social a span-hover{
+    background-color: #f12020;
+}
+.left-box{
+    height: 20px;
+    width: 450px;
+}
+.center-box{
+    height: 20px;
+    width: 450px;
+
+}
+.right-box{
+    height: 20px;
+    width: 450px;
+}
+.copy{
+    height:30px;
+    width: 100%;
+    text-align: center;
+    
+    left: 0px;
+    bottom: 0px;
+    padding-top:30px;
+    background-color:grey; 
+}
+
+ul li{
+  list-style: none;
+
+  display: inline-block;
+  padding: 0 15px;
+}
+
+ul li a{
+  font-size: 17px;
+  text-decoration: none;
+}
+li a:hover{
+  color:black;
+  font-size: 20px;
+}
+
+
+</style>
+</head>
+
+<body>
+   <div class="mmc">	
+
+       <header>
+       	<div class="logo">
+       	<img src="education.png">
+       </div>
+       <div class="info">
+        <h1 style="font-size:50px;">Online Library</h1>
+        <p>This is an online library management system</p>
+      </div>
+         <nav>
+         	<ul id="right-nav">
+        <li><a href="index2.html"><b>Home</b></a></li>
+       <li><a href="registration1.html"><b>Register</b></a></li>
+       <li><a href="page.html"><b>SignIn</b></a></li>
+       <li><a href="Feedback(1).html"><b>Feedback</b></a></li>
+      </ul>
+         </nav>
+
+       </header>
+       <section>
+             <div class="container active"><img src="th(9).jpg"></div>
+             <div class="container"><img src="th(10).jpg"></div>
+             <div class="container"><img src="th(13).jpg"></div>
+             <div class="container"><img src="th(14).jpg"></div>
+       </section>
+       <script type="text/javascript">
+  
+
+setInterval(function()
+
+{
+if(document.getElementsByClassName("container")[0].classList.contains("active")){
+
+document.getElementsByClassName("container")[1].classList.add("active");
+document.getElementsByClassName("container")[0].classList.remove("active");
+
+
+
+}
+
+else if
+(document.getElementsByClassName("container")[1].classList.contains("active")){
+document.getElementsByClassName("container")[2].classList.add("active");
+
+document.getElementsByClassName("container")[1].classList.remove("active");
+
+}
+else if(document.getElementsByClassName("container")[2].classList.contains("active")){
+document.getElementsByClassName("container")[3].classList.add("active");
+document.getElementsByClassName("container")[2].classList.remove("active");
+
+
+
+}
+else if(document.getElementsByClassName("container")[3].classList.contains("active")){
+document.getElementsByClassName("container")[0].classList.add("active");
+
+document.getElementsByClassName("container")[3].classList.remove("active");
+}
+
+  },4000);
+
+
+
+
+
+
+
+
+
+</script>
+       <footer>
+        
+          <div class="main-content">
+            <div class="left-box">
+              <h2 style="font-size: 30px;">  About us</h2>
+              <div class="content">
+                <p>   This is an online library<br>to issue,submit and read books online</p>
+                
+              </div>
+            </div>
+            <div class="center-box">
+              <h2 style="font-size: 30px;">Adress</h2>
+              <div class="content">
+                <div class="place">
+                  <i class="fa fa-map-marker" aria-hidden="true"></i>
+                  <span class="text">Kumira,Chittagong</span>
+
+                  </div>
+                  <div class="phone">
+                    <i class="fa fa-phone" aria-hidden="true"></i>
+                    <span class="text">+880-1817797935</span>
+                  </div>
+                  <div class="email">
+                    <i class="fa fa-envelope" aria-hidden="true"></i>
+                    <span class="text">c193206@gmail.com</span>
+                  </div>
+              </div>
+            </div>
+            <div class="right-box">
+              <h2 style="font-size: 30px;">Contact us</h2>
+              <div class="content">
+                <form action="index.py" method="post">
+                  <div class="email">
+                    <div class="text">Email*</div>
+                    <input type="email" name="email" required>
+                  </div>
+                  <div class="msg">
+                    <div class="text">Message*</div>
+                    <textarea rows="2" cols="25" name="msg" required></textarea>
+                  </div>
+                  <div class="btn">
+                    <button type="submit">send</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="copy">
+            &copy;coding.com|Designed by Group-5
+          </div>
+
+       </footer>
+    </div>
+
+
+</body>
+</html>

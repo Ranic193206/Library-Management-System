@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>Student Registration</title>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style type="text/css">
+    html, body, div, span, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+abbr, address, cite, code,
+del, dfn, em, img, ins, kbd, q, samp,
+small, strong, sub, sup, var,
+b, i,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section, summary,
+time, mark, audio, video {
+margin:0;
+padding:0;
+border:0;
+outline:0;
+font-size:100%;
+vertical-align:baseline;
+background:transparent;
+}
+
+*{
+  margin:0;
+  padding:0;
+}
+
+body {
+line-height:1;
+}
+
+article,aside,details,figcaption,figure,
+footer,header,hgroup,menu,nav,section { 
+display:block;
+}
+
+nav ul {
+list-style:none;
+}
+
+blockquote, q {
+quotes:none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+content:'';
+content:none;
+}
+
+a {
+margin:0;
+padding:0;
+font-size:100%;
+vertical-align:baseline;
+background:transparent;
+}
+
+/* change colours to suit your needs */
+ins {
+background-color:#ff9;
+color:#000;
+text-decoration:none;
+}
+
+/* change colours to suit your needs */
+mark {
+background-color:#ff9;
+color:#000; 
+font-style:italic;
+font-weight:bold;
+}
+
+del {
+text-decoration: line-through;
+}
+
+abbr[title], dfn[title] {
+border-bottom:1px dotted;
+cursor:help;
+}
+
+table {
+border-collapse:collapse;
+border-spacing:0;
+}
+
+/* change border colour to suit your needs */
+hr {
+display:block;
+height:1px;
+border:0; 
+border-top:1px solid #cccccc;
+margin:1em 0;
+padding:0;
+}
+
+input, select {
+vertical-align:middle;
+}
+
+/*-------------------------------Main code   INDEX ---------------------------------------------------------*/
+
+.wrapper
+{
+  height: 660px;
+  width: 1350px;
+  /*background-color: red;*/
+}
+header
+{
+  height: 30px;
+  width: 100%;
+  background-color: black;
+  padding: 2px;
+}
+section
+{
+  height: 550px;
+
+  width: 100%;
+  background-color: grey;
+}
+footer
+{
+  height: 82px;
+  width: 100%;
+  background-color: black;
+}
+.logo
+{
+  float :left;
+  padding-left: 20px;
+
+}
+.logo img 
+{
+  padding-left: 80px;
+}
+
+li a
+{
+  color: white;
+  text-decoration: none;
+}
+nav
+{
+  float: right;
+  word-spacing: 30px;
+  padding: 20px;
+}
+nav li 
+{
+  display: inline-block;
+  line-height: 80px;
+}
+
+section{
+  width:100%;
+}
+
+section .sec_img
+       {
+  height: 550px;
+  margin-top: 0px;
+  background-image: url("th(6).jpg");
+
+
+}
+.box
+{
+  height: 300px;
+  width: 450px;
+  background-color: #030002;
+  margin: 70px auto;
+  opacity: .6;
+  color: white;
+}
+/*------------------------------registration--------------------*/
+.reg_img
+{
+  height: 700;
+  margin-top: 0px;
+  background-image: url("th(6).jpg");
+}
+#register{
+  margin-left: 30px;
+}
+label{
+  color:white;
+  font-family:sans-serif;
+  font size: 10px;
+  font-style: italic; 
+}
+.box2
+{
+  height: 500px;
+  width: 400px;
+  background:#4DC889 /*#FF33B2*/;
+  margin: 0px auto;
+  opacity: 3;
+  color: white;
+  border-radius: 10px;
+  font size:8px;
+  padding: 30px;
+}
+#name{
+  width: 250px;
+  margin-right: 150px;
+  border: none;
+  border-radius: 3px;
+  outline:0;
+  padding: 5px;
+}
+
+#id{
+  width: 250px;
+  margin-right: 150px;
+  border: none;
+  border-radius: 3px;
+  outline:0;
+  padding: 5px;
+}
+#email{
+  width: 250px;
+  margin-right: 150px;
+  border: none;
+  border-radius: 3px;
+  outline:0;
+  padding: 5px;
+}
+#password{
+  width: 250px;
+  margin-right: 150px;
+  border: none;
+  border-radius: 3px;
+  outline:0;
+  padding: 5px;
+}
+.emailText,
+.passText{
+  display: block;
+  font-weight: 300;
+  font-family:Arial,sans-serif;
+  font-size: 15px;
+  padding: 5px;
+}
+label.valid .emailText,
+label.valid .passText{
+  color: white;
+  opacity: 3;
+}
+label.invalid .emailText,
+label.invalid .passText{
+  color: black;
+  opacity: 3;
+}
+label.valid::before,
+label.invalid::before{
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  top: 18px;
+  right: 5px;
+  z-index: 100;
+}
+
+.login{
+  width:260px;
+
+}
+
+.form{
+  width:400px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  margin-top:-20px;
+}
+
+
+ul li{
+  list-style: none;
+  display: inline-block;
+  padding: 0 15px;
+}
+
+ul li a{
+  font-size: 16px;
+}
+
+header{
+  background:dodgerblue;
+  display:flex;
+  justify-content: center;
+  height: 50px;
+  border-bottom: 2px solid white;
+  width:100%;
+  align-items: center;
+
+}
+
+
+li a:hover{
+  color:black;
+  font-size: 18px;
+}
+
+.left-nav{
+  width:60px;
+  height:60px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.logo{
+  width:60px;
+  height:60px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.conheader{
+  min-width:1100px;
+  background: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+ img{
+  width:50px;
+height: 50px;
+}
+
+
+</style>
+
+  
+</head>
+<body>
+<header>
+<div class="conheader">
+      <div id="left-nav">
+    <img src="education.png">      
+      </div>
+      <ul id="right-nav">
+        <li><a href=""><b>Home</b></a></li>
+       <li><a href=""><b><a href="registration.html">Register</a></b></a></li>
+       <li><a href=""><b>Sign in</b></a></li>
+       <li><a href=""><b>About</b></a></li>
+       <li><a href=""><b>Contact Us</b></a></li>
+      </ul>
+      </div>
+      </header>
+
+<section>
+  <div class="reg_img">
+
+    <div class="box2">
+        <h1 style="color:black; text-align: center; font-size: 32px;font-style:italic;">Library Management System</h1><br>
+        <h1 style="color:white; text-align: center; font-size: 25px;">User Registration Form</h1><br>
+      <form action="student.py" method="post">
+        <br><br>
+        <div class="form">
+        <div class="login">
+          <lable> First Name : </lable><br>
+          <input type="text" name="first" id="name" placeholder="Enter First Name" required=""> <br><br>
+          <lable> Last Name : </lable><br>
+          <input type="text" name="last" id="name" placeholder="Enter Last Name" required=""> <br><br>
+          <lable> UserName : </lable><br>
+          <input type="text" name="username" id="name" placeholder="Enter Username" required=""> <br><br>
+          <lable> ID : </lable><br>
+          <input type="text" name="id" id="id" placeholder="Enter ID no." required=""> <br><br>
+          <lable> Email : </lable><br>
+          <label class="emailBox">
+                   <input  type="email" name="email" id="email" placeholder="Enter Email">
+                   <span class="emailText"></span>
+         </label>
+         <lable> Password : </lable><br>
+         <label class="passBox">
+                  <input type="password" name="password" id="password" placeholder="Enter Password">
+                 <span class="passText"></span>
+          <input type="submit" value="Sign Up" style="width: 90px;margin-right: 20px;border: none;border-radius: 2px;outline:0;"></div>
+      </form>
+     
+    </div>
+  </div>
+  </div>
+</section>
+  <script>
+    const email = document.getElementById("email");
+    const password = document.getElementById("password");
+
+    email.addEventListener('input',()=>{
+      const emailBox = document.querySelector('.emailBox');
+      const emailText = document.querySelector('.emailText');
+      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+      if(email.value.match(emailPattern)){
+        emailBox.classList.add('valid');
+        emailBox.classList.remove('invalid');
+        emailText.innerHTML = "Your Email Address is Valid"; 
+      }else{
+        emailBox.classList.add('invalid');
+        emailBox.classList.remove('valid');
+        emailText.innerHTML = "Must be a valid email address.";
+      }
+      if(email==""){
+        emailBox.classList.remove('valid');
+        emailBox.classList.remove('invalid');
+        emailText.innerHTML = ""; 
+      }
+    });
+
+    password.addEventListener('input',()=>{
+      const passBox = document.querySelector('.passBox');
+      const passText = document.querySelector('.passText');
+      const passPattern = /(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}$/;
+
+      if(password.value.match(passPattern)){
+        passBox.classList.add('valid');
+        passBox.classList.remove('invalid');
+        passText.innerHTML = "Your Password is Valid"; 
+      }else{
+        passBox.classList.add('invalid');
+        passBox.classList.remove('valid');
+        passText.innerHTML = "Your password must be at least 8 characters as well as contain at least one uppercase, one lowercase,and one number.";
+      }
+    });
+  </script>
+</body>
+</html>
